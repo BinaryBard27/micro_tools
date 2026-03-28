@@ -2,7 +2,6 @@
 
 A high-performance, privacy-first React + Vite application featuring 19 robust micro-tools for developers, office workers, and creators. Inspired by iLovePDF but built with a professional, SaaS-inspired "Sidebar + Workstation" architecture.
 
-![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![React](https://img.shields.io/badge/react-19-blue.svg)
 ![Vite](https://img.shields.io/badge/vite-8-purple.svg)
 ![Tailwind](https://img.shields.io/badge/tailwind-3-sky.svg)
@@ -66,6 +65,3 @@ npm run build
 
 ## 🛡️ Privacy Guard
 This application follows a **Zero-Server** policy. All computations, image processing, and data transformations are performed entirely on the client side. Your data never touches a server.
-
-## 📄 License
-This project is licensed under the MIT License.
